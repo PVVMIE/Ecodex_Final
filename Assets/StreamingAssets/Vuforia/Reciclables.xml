@@ -1,10 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <QCARConfig>
   <Tracking>
-    <ImageTarget name="Target_Carton" size="0.100000 0.100000" />
+    <ImageTarget name="periodico_comercio" size="0.100000 0.152679" />
+    <ImageTarget name="periodico_elperuano" size="0.100000 0.066711" />
+    <ImageTarget name="envase_pulp315" size="0.100000 0.100000" />
+    <ImageTarget name="envase_pulp" size="0.100000 0.096106" />
+    <ImageTarget name="cajacereal_chocopic" size="0.100000 0.056208" />
+    <ImageTarget name="cajacereal_froot" size="0.100000 0.100000" />
+    <ImageTarget name="botella_cielo" size="0.100000 0.210938" />
+    <ImageTarget name="botella_sanluis" size="0.100000 0.100000" />
+    <ImageTarget name="botellavidrio_fanny" size="0.100000 0.130000" />
+    <ImageTarget name="botellavidrio_queen" size="0.100000 0.130000" />
+    <ImageTarget name="botellavidrio_gloria" size="0.100000 0.100000" />
+    <ImageTarget name="lata_sinetiqueta" size="0.100000 0.145867" />
+    <ImageTarget name="lata_ideal" size="0.100000 0.100000" />
+    <ImageTarget name="Lata_bonle_familiar" size="0.100000 0.100000" />
+    <ImageTarget name="Botella_Inkacola" size="0.100000 0.255425" />
     <ImageTarget name="Lata_gloria" size="1.000000 1.000000" />
-    <ImageTarget name="i" size="1.000000 0.735955" />
-    <ImageTarget name="Target_IncaKola" size="0.100000 0.040357" />
-    <ImageTarget name="IncaKola" size="0.100000 0.255425" />
   </Tracking>
 </QCARConfig>
